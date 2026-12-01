@@ -1,0 +1,7 @@
+pymupdf
+chromadb
+sentence-transformers
+google-genai
+python-dotenv
+streamlit
+transformers
